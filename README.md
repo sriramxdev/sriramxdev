@@ -30,7 +30,7 @@ Building reproducible ML evaluation pipelines, Rust-backed Python tooling, and s
 |---|---|---|
 | **[DynaPrune](https://crates.io/crates/dynaprune)** | Rust, PyO3, Maturin, NumPy | Published dual-licensed Rust crate (`v0.1.0` on crates.io) for real-time human skeletal landmark pruning using Euclidean distance scoring, shoulder-width normalization, and zero-copy Python bindings |
 | **[ModelEval](https://github.com/sriramxdev/ModelEval)** | Python, PyTorch, Keras 3, GitHub Actions, Pixi | MLOps CI/CD gating pipeline benchmarking model checkpoints for reproducible evaluation and regression checks |
-| **[Echo-Sync](https://github.com/sriramxdev/Echo-Sync)** | Python, PyTorch, MediaPipe, ONNX Runtime, ST-GCN | 4-member final-year capstone building an edge-deployable real-time sign-language recognition pipeline (75 Holistic landmarks → ONNX ST-GCN) |
+| **[Echo-Sync](https://github.com/sriramxdev/Echo-Sync)** | Python, PyTorch, MediaPipe, ONNX Runtime, ST-GCN | **Leading & architecting** a 4-member final-year capstone building an edge-deployable real-time sign-language recognition pipeline (75 Holistic landmarks → ONNX ST-GCN) |
 | **[Utilitorium](https://utilitorium.sriramxdev.me)** | Astro, KaTeX, Cloudflare Workers | Live web utility hub featuring a local KaTeX math renderer for notes and lightweight Cloudflare Worker visit counters |
 
 ### Open Source
