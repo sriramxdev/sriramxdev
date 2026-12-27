@@ -2,7 +2,7 @@
 
 # Sri Ram Sharma
 
-**AI/ML & Systems Engineer · Final-Year B.Tech CSE (AI & ML) @ UCER**
+**AI/ML & Systems Engineer · Final-Year B.Tech CSE (AI & ML)**
 
 Building reproducible ML evaluation pipelines, Rust-backed Python tooling, and structured LLM extraction systems.
 
@@ -17,7 +17,7 @@ Building reproducible ML evaluation pipelines, Rust-backed Python tooling, and s
 
 ## About
 
-- **Final-year B.Tech, CSE (AI & ML)** at United College of Engineering & Research (expected mid-2027)
+- **Final-year B.Tech, CSE (AI & ML)**(expected mid-2027)
 - **Engineering focus:** Decoupling probabilistic LLM/ML outputs from deterministic compilers, schemas, and mathematical gates
 - **Core stack:** Python (FastAPI, Pydantic v2, PyTorch, ONNX), Rust (PyO3, Maturin), MongoDB (including hybrid Vector + BM25 search), GitHub Actions, Pixi, and Docker/Podman
 - **Currently:** Looking for **AI/ML, LLMOps/Evals, or Backend/Systems** internships and new-grad roles (remote-first or relocation post-graduation)
