@@ -41,9 +41,8 @@ Building reproducible ML evaluation pipelines, Rust-backed Python tooling, and s
 
 ## Certifications
 
-- **GitHub Foundations**
-- **MongoDB Python Developer Path** *(MongoDB for Students)*
-
+- **[GitHub Foundations](https://learn.microsoft.com/en-us/users/sriramxdev/credentials/582c8d1efcef3b0c)** *(Microsoft Learn)*
+- **[MongoDB CRUD](https://www.credly.com/badges/0407ccec-3117-46c3-b446-e78a4531ef04)** *(Credly)*
 ---
 
 ## Technical Stack
