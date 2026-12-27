@@ -2,7 +2,7 @@
 
 # Sri Ram Sharma
 
-**AI/ML & Systems Engineer · Final-Year B.Tech CSE (AI & ML)**
+**AI/ML & Systems Engineer · Final-Year B.Tech CSE (AI & ML) @ UCER**
 
 Building reproducible ML evaluation pipelines, Rust-backed Python tooling, and structured LLM extraction systems.
 
@@ -17,9 +17,9 @@ Building reproducible ML evaluation pipelines, Rust-backed Python tooling, and s
 
 ## About
 
-- **Final-year B.Tech, CSE (AI & ML)** (expected mid-2027)
+- **Final-year B.Tech, CSE (AI & ML)** at United College of Engineering & Research (expected mid-2027)
 - **Engineering focus:** Decoupling probabilistic LLM/ML outputs from deterministic compilers, schemas, and mathematical gates
-- **Core stack:** Python (FastAPI, Pydantic v2, PyTorch, ONNX), Rust (PyO3, Maturin), MongoDB Atlas hybrid search (Vector + BM25), GitHub Actions, Pixi, and Docker/Podman
+- **Core stack:** Python (FastAPI, Pydantic v2, PyTorch, ONNX), Rust (PyO3, Maturin), MongoDB (including hybrid Vector + BM25 search), GitHub Actions, Pixi, and Docker/Podman
 - **Currently:** Looking for **AI/ML, LLMOps/Evals, or Backend/Systems** internships and new-grad roles (remote-first or relocation post-graduation)
 
 ---
@@ -65,16 +65,15 @@ Building reproducible ML evaluation pipelines, Rust-backed Python tooling, and s
 **Backend, Web & Databases**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic_v2-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Systems, Containers & DevOps**
-![Linux](https://img.shields.io/badge/Linux_(Fedora)-51A2DA?style=flat-square&logo=fedora&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
@@ -85,7 +84,7 @@ Building reproducible ML evaluation pipelines, Rust-backed Python tooling, and s
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sriramxdev&show_icons=true&theme=dark&bg_color=0D1117&title_color=EA580C&icon_color=EA580C&text_color=E4E4E7&hide_border=true&count_private=true" height="160" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sriramxdev&layout=compact&theme=dark&bg_color=0D1117&title_color=EA580C&text_color=E4E4E7&hide_border=true" height="160" alt="Top languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sriramxdev&theme=github_dark" height="160" alt="GitHub stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sriramxdev&theme=github_dark" height="160" alt="Top languages"/>
 
 </div>
